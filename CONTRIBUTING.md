@@ -4,7 +4,7 @@ Contributions to App Store Connect MCP are welcome.
 
 ## Development
 
-- Use Node.js 20+ and install dependencies with `npm ci`.
+- Use Node.js 22+ and install dependencies with `npm ci`.
 - Follow the existing TypeScript style and keep dependencies minimal.
 - Keep App Store Connect operations read-only. Never commit credentials, private keys, or private app data.
 
@@ -20,7 +20,7 @@ npm run test:package
 Automated tests must use synthetic data and make no network requests. Update the relevant
 [tool contracts](docs/tools.md) when changing tool behavior.
 
-GitHub Actions runs all four checks on Ubuntu with Node.js 20, 22, 24, and 26.
+GitHub Actions runs all four checks on Ubuntu with Node.js 22, 24, and 26.
 Run `npm ci` before the package smoke test: it installs the packed CLI offline
 using the same locked dependency versions from the npm cache. The smoke test
 checks package contents, removal of stale build artifacts, and MCP initialization,

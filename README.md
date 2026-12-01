@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/timokoethe/appstoreconnect-mcp/actions/workflows/ci.yml/badge.svg?event=pull_request)](https://github.com/timokoethe/appstoreconnect-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-![Node.js: 20+](https://img.shields.io/badge/Node.js-20%2B-5FA04E?logo=nodedotjs&logoColor=white)
+![Node.js: 22+](https://img.shields.io/badge/Node.js-22%2B-5FA04E?logo=nodedotjs&logoColor=white)
 
 Read-only access to Apple App Store Connect from Codex and other [MCP](https://modelcontextprotocol.io/) clients. Inspect apps, releases, store metadata, builds, TestFlight groups, customer reviews, and screenshot metadata.
 
@@ -24,7 +24,7 @@ See the [tool reference](docs/tools.md) for all 16 tools and the [roadmap](docs/
 
 ## Quick start with Codex
 
-Requires **Node.js 20+**, **npm**, and an App Store Connect **team API key**.
+Requires **Node.js 22+**, **npm**, and an App Store Connect **team API key**.
 Individual API keys are not supported. No clone, build, or global installation is needed.
 
 Replace the placeholders with your credentials and the absolute path to your key:

@@ -1,6 +1,6 @@
 # Development and releases
 
-Use Node.js 20+ and npm. Commands below assume a checkout of the repository.
+Use Node.js 22+ and npm. Commands below assume a checkout of the repository.
 
 ## Build from source
 
@@ -29,7 +29,7 @@ For credentials, see the [setup guide](setup.md#credentials).
 
 ## Manual startup
 
-For a manual run on Node.js 20.6+, create a local `.env.local` file (ignored by Git):
+For a manual run, create a local `.env.local` file (ignored by Git):
 
 ```dotenv
 ASC_KEY_ID=YOUR_KEY_ID
@@ -60,7 +60,7 @@ npm run test:package
 
 Tests use synthetic data and make no network requests. See [CONTRIBUTING.md](https://github.com/timokoethe/appstoreconnect-mcp/blob/main/CONTRIBUTING.md) for contribution guidelines.
 
-GitHub Actions runs these checks on Ubuntu with Node.js 20, 22, 24, and 26 for
+GitHub Actions runs these checks on Ubuntu with Node.js 22, 24, and 26 for
 pull requests, including new commits pushed to an open pull request. The package
 smoke test packs the server, checks its contents, installs it offline using the
 lockfile versions cached by `npm ci`, and checks the installed CLI over MCP with
@@ -118,5 +118,11 @@ such as `v1.0.2` on the intended commit. The version after `v` must exactly matc
 automatically generated notes, grouped by PR labels in `.github/release.yml`.
 Tags such as `v1.1.0-beta1` create prereleases and require a matching package version.
 Before creating the release, the workflow runs the same four CI checks on the tag
-commit with Node.js 20, 22, 24, and 26. All checks must pass.
-This workflow does not publish to npm; npm publication is a separate step.
+commit with Node.js 22, 24, and 26. All checks must pass.
+After the workflow creates the first release with the new minimum, add this note to the
+generated release notes before publishing to npm.
+
+> This release requires Node.js 22 or later. If you use Node.js 20, upgrade Node.js
+> before updating the MCP server.
+
+GitHub release creation and npm publication are separate steps.
