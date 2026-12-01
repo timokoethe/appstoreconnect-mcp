@@ -14,12 +14,13 @@ Read-only access to Apple App Store Connect from Codex and other [MCP](https://m
 | Store versions | `list_app_versions`, `get_app_version` |
 | Localized metadata | `list_app_infos`, `list_app_info_localizations`, `list_version_localizations` |
 | Builds & TestFlight | `list_builds`, `get_build`, `list_beta_groups`, `list_beta_group_builds` |
+| TestFlight text | `list_beta_app_localizations`, `list_beta_build_localizations` |
 | Customer reviews | `list_customer_reviews` |
 | Screenshot metadata | `list_screenshot_sets`, `list_screenshots` |
 
 Lists support bounded pagination. Screenshot tools return filenames, dimensions, and delivery state; they do not download images. TestFlight tools exclude tester identities.
 
-See the [tool reference](docs/tools.md) for all 14 tools and the [roadmap](docs/roadmap.md) for scope and planned coverage.
+See the [tool reference](docs/tools.md) for all 16 tools and the [roadmap](docs/roadmap.md) for scope and planned coverage.
 
 ## Quick start with Codex
 

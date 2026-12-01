@@ -1,6 +1,6 @@
 # Tool reference
 
-All 14 tools below are implemented over local MCP stdio. They provide selected,
+All 16 tools below are implemented over local MCP stdio. They provide selected,
 read-only App Store Connect data, not complete Apple API coverage.
 
 List tools return `{ items, nextCursor }`; single-record tools return `{ item }`.
@@ -27,6 +27,8 @@ output fields, examples, and Apple API mappings.
 | [`get_build`](tools/get_build.md) | `buildId` | Build details and available internal/external beta states. |
 | [`list_beta_groups`](tools/list_beta_groups.md) | `appId` | TestFlight group IDs, names, and internal-group flags. |
 | [`list_beta_group_builds`](tools/list_beta_group_builds.md) | `betaGroupId` | Associated builds in Apple order; use `get_build` for marketing-version/platform context. |
+| [`list_beta_app_localizations`](tools/list_beta_app_localizations.md) | `appId` | Localized TestFlight beta app descriptions. |
+| [`list_beta_build_localizations`](tools/list_beta_build_localizations.md) | `buildId` | Localized TestFlight testing notes. |
 | [`list_customer_reviews`](tools/list_customer_reviews.md) | `appId` | Reviews with optional rating/territory filters and date sorting; excludes reviewer nicknames and responses. |
 | [`list_screenshot_sets`](tools/list_screenshot_sets.md) | `versionLocalizationId` | Screenshot set IDs and display types. |
 | [`list_screenshots`](tools/list_screenshots.md) | `screenshotSetId` | Ordered filenames, available dimensions, and delivery states; no image downloads or asset URLs. |
