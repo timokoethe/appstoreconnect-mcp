@@ -2,7 +2,7 @@
 
 The core inspection workflow and extensions for screenshot metadata, customer reviews,
 build beta states, and TestFlight groups are implemented. See the [tool reference](tools.md)
-for the current 14 tools and [shared behavior](tools/shared-behavior.md) for their limits.
+for the current 16 tools and [shared behavior](tools/shared-behavior.md) for their limits.
 
 ## Purpose and prioritization
 
@@ -19,6 +19,7 @@ Priority is based on usefulness for everyday release work, reuse by other workfl
 | Screenshots | Metadata implemented | Set discovery and ordered metadata are available; image download/rendering remains deferred. |
 | Customer reviews | Implemented | Supports feedback triage with useful filters and bounded text output. |
 | Build beta states and TestFlight groups | Implemented | Inspect internal/external states, groups, and associated builds without tester identities. |
+| TestFlight localizations | Implemented | Read localized beta app descriptions and build-specific testing notes. |
 | Review submissions and phased release | Later | Adds release diagnostics beyond the version state; must not imply access to every App Review message. |
 | Pricing, territory availability, subscriptions, in-app purchases | Later | Valuable for commercial audits, but introduces several separate resource models. |
 | Analytics, sales, and finance reports | Later, separate design | Different permissions, formats, volumes, and reporting periods. Existing analytics requests may be read; this server must never create a report request. |
